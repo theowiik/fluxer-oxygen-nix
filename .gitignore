@@ -1,0 +1,6 @@
+# nix build outputs
+result
+result-*
+
+# local clone of the upstream source, for reference
+src/
